@@ -12,4 +12,4 @@ The following operations are supported through ChatCalculator:
 
 
 
-**\* If one of these terms does not make sense, consult the `Calculation Results` on [Wikipedia's page](http://en.wikipedia.org/wiki/Template:Calculation_results).
+**\* If one of these terms does not make sense, consult on [Wikipedia's page](http://en.wikipedia.org/wiki/Template:Calculation_results).
