@@ -1,6 +1,6 @@
 The following operations are supported through ChatCalculator:  
 
-|    Operation    | Description | Operator | Number Usage | Example |
+|    Operation    | Description | Operator | Number Usage\* | Example |
 | :-------------: | ----------- | :------: | :----------- | ------- |
 |  **Addition**   | Adds two numbers | **+** | **x** - addend<br>**y** - addend | `3 + 4`<br> = 7 |
 | **Subtraction** | Subtracts two numbers | **-** | **x** - minuend<br>**y** - subtrahend | `10 - 7`<br> = 3 |
@@ -19,5 +19,5 @@ The following operations are supported through ChatCalculator:
 | **Secant**\*\* | Finds the secant of the given value | **sec** | **x** - value<br>**y**\*\* | `180 sec d`<br>= -1 |
 | **Cotangent**\*\* | Finds the cotangent of the given value | **cot** | **x** - value<br>**y**\*\* | `45 cot d`<br>= 1 |
 
-__\*__ If one of these terms does not make sense, consult on [Wikipedia's page](http://en.wikipedia.org/wiki/Template:Calculation_results).  
+__\*__ If one of these terms does not make sense, consult [Wikipedia](http://en.wikipedia.org/wiki/Template:Calculation_results).  
 __\*\*__ **All** trig functions (and their inverses) must have the second term as either **d** (degrees) or **r** (radians), and values will be found accordingly. **Please note** that after testing various Unit Circle values, trig values are not always exact. For example, according to ChatCalculator, `45 tan d` is `0.9999999999...` which in reality is 1. If a number is in scientific notation with a huge negative power, i.e. `1.914E-16`, assume it is 0.
