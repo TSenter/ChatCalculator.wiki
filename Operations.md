@@ -10,8 +10,8 @@ The following operations are supported through ChatCalculator:
 | **Powers** | Raises a number to another | **^** | **x** - base<br>**y** - power | `5 ^ 2`<br> = 25 |
 | **Logarithms** | Finds the **z**th power | **log** | **x** - base<br>**y** - antilogarithm | `2 log 32`<br> = 5 |  
 | **Roots** | Finds the **x**th root of y | **rt** | **x** - degree<br>**y** - radicand | `3 rt 8`<br> = 2 |
-| **Random Integers** | Gives a random integer (whole number) between the range **x** and **y** <br> [***x***, ***y***) | **randi** | **x** - minimum<br>**y** - maximum | `5 randi 10`<br>= 9 |
-| **Random Doubles** | Gives a random double (with decimals) between the range **x** and **y** <br> [***x***, ***y***) | **randd** | **x** - minimum<br>**y** - maximum | `5 randd 10`<br>= 9.012157862836332... |
+| **Random Integers** | Gives a random integer (whole number) between the range **x** and **y** <br> [***x***, ***y***) | **randi** | **x** - minimum<br> **y** - maximum | `5 randi 10`<br>= 9 |
+| **Random Doubles** | Gives a random double (with decimals) between the range **x** and **y** <br> [***x***, ***y***) | **randd** | **x** - minimum<br> **y** - maximum | `5 randd 10`<br>= 9.012157862836332... |
 | **Sine**\*\* | Finds the sine of the given value | **sin** | **x** - value<br>**y**\*\* | `90 sin d`<br>= 1 |
 | **Cosine**\*\* | Finds the cosine of the given value | **cos** | **x** - value<br>**y**\*\* | `90 cos d`<br>= 0 |
 | **Tangent**\*\* | Finds the tangent of the given value | **tan** | **x** - value<br>**y**\*\* | `45 tan d`<br>= 1 |
