@@ -4,4 +4,4 @@ This page includes items I plan on implementing/fixing in future versions of Cha
 
 | Work-in-Progress | Version | Name | Description | Status |
 | :--------------: | :-----: | ---- | ----------- | ------ |
-| ✓ | 1.3 | Recipe calculator | Allows you to calculate what items are needed to craft something | In Progress |
+| ✓ ✗ | 1.3 | Recipe calculator | Allows you to calculate what items are needed to craft something | In Progress |
